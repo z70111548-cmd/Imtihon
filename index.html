@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesla Info</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    <h3 class="sd">Добро пожаловать на <mark>сайт Тесла!</mark></h3> 
+    <p>Вы хотите узнать о машинах Тесла?</p>   
+    
+    <ul>
+        <li><p style="color: green;">Наши модели</p></li>
+        <li><p style="color: red;">Тесла модель Y</p></li>
+        <li><p style="color: yellow;">Тесла модель X</p></li>
+        <li><p>Тесла модель 3</p></li>
+    </ul>
+<p style="border:2px;">Выберите цвет машины</p>
+<p>Выберите модель машины</p>
+    <table class="gt" border="1" cellpadding="5">
+        <caption style="background-color: yellow;">Поиск информации о Tesla</caption>
+        <thead>
+            <tr class="as">
+                <th class="nm">Название</th>
+                <th>Батарея</th>
+                <th>Разгон (0–100 км/ч)</th>
+                <th>Максимальная скорость</th>
+                <th>Запас хода</th>
+                <th>Мощность двигателя</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="fg">
+                <td class="nm">Tesla Model Y</td>
+                <td>90 кВт·ч</td>
+                <td>5 сек</td>
+                <td>217 км/ч</td>
+                <td>576 км (WLTP)</td>
+                <td>680 л.с.</td>
+            </tr>
+            <tr class="fg">
+                <td class="nm">Tesla Model X</td>
+                <td>110 кВт·ч</td>
+                <td>3.9 сек</td>
+                <td>250 км/ч</td>
+                <td>629 км (WLTP)</td>
+                <td>680 л.с.</td>
+            </tr>
+            <tr class="fg">
+                <td class="nm">Tesla Model 3</td>
+                <td>90 кВт·ч</td>
+                <td>4.4 сек</td>
+                <td>201 км/ч</td>
+                <td>629 км (WLTP)</td>
+                <td>689 л.с.</td>
+            </tr>
+            <tr class="fg">
+                <td class="nm">Tesla Model S</td>
+                <td>110 кВт·ч</td>
+                <td>3.2 сек</td>
+                <td>250 км/ч</td>
+                <td>644 км (WLTP)</td>
+                <td>680 л.с.</td>
+            </tr>
+        </body>
+    </table>
+
+    <p>Выберите модель машины:</p>
+    <form action="">
+        <label><input type="radio" name="tesla" value="Y"> Tesla Model Y</label><br>
+        <label><input type="radio" name="tesla" value="X"> Tesla Model X</label><br>
+        <label><input type="radio" name="tesla" value="3"> Tesla Model 3</label><br>
+        <label><input type="radio" name="tesla" value="S"> Tesla Model S</label>
+    </form>
+<br>
+<button class="az">Отправить</button>
+    <img src="./Аннотация.png" alt="Tesla" width="400">
+
+    <h3>Вот адрес нашей компании:</h3>
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2996.090444601801!2d69.25111047520238!3d41.328646599637985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b4de6366ef1%3A0x10017ff0118e5ea!2sTesla%20Medical%20Systems!5e0!3m2!1sru!2s!4v1758777264955!5m2!1sru!2s" 
+        width="600" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</body>
+</html>
